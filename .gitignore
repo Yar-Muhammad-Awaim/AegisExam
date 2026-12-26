@@ -45,5 +45,4 @@ Thumbs.db
 # Misc
 *.vsconfig
 
-config.bat
 node_modules
